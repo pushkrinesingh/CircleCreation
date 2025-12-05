@@ -20,7 +20,6 @@ function ObjectCreation(e) {
     element: null,
   };
   circle.push(obj);
-
   CreateCircles(obj);
   enablebuttons();
 }
@@ -36,7 +35,6 @@ function CreateCircles(obj) {
   span.style.left = lastObj.x - 15 + "px";
 
   wrapper.append(span);
-
   obj.element = span;
 }
 
